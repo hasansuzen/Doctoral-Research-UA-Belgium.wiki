@@ -21,5 +21,15 @@ You can access all data set processes in the data analysis of my PhD thesis and 
 [ucdp-brd-conf-221.xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754780/ucdp-brd-conf-221.xlsx)
 
 [ucdp-onesided-221.xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754821/ucdp-onesided-221.xlsx)
+[2018 russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755020/2018.russia.txt)
+[2019 eastern europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755021/2019.eastern.europe.txt)
+[2019 russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755022/2019.russia.txt)
+[2020 eastern europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755023/2020.eastern.europe.txt)
+[2020 russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755024/2020.russia.txt)
+[2021 eastern_europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755025/2021.eastern_europe.txt)
+[2021 russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755026/2021.russia.txt)
 
 [ucdp-prio-acd-221.xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754856/ucdp-prio-acd-221.xlsx)
+
+[2018 eastern europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755017/2018.eastern.europe.txt)
+
