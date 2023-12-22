@@ -4,3 +4,4 @@ You can access all data set processes in the data analysis of my PhD thesis and 
 
 
 
+[Survey Data.xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754645/Survey.Data.xlsx)
