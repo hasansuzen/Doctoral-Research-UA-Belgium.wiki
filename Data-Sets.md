@@ -31,5 +31,20 @@ You can access all data set processes in the data analysis of my PhD thesis and 
 
 [ucdp-prio-acd-221.xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754856/ucdp-prio-acd-221.xlsx)
 
-[2018 eastern europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755017/2018.eastern.europe.txt)
+[LiveUAMap 2018 eastern europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755017/2018.eastern.europe.txt)
+
+[2018 LiveUAMap russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755043/2018.LiveUAMap.russia.txt)
+
+[2019 LiveUAMap eastern europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755047/2019.LiveUAMap.eastern.europe.txt)
+
+[2019 LiveUAMap russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755049/2019.LiveUAMap.russia.txt)
+
+[2020 LiveUAMap eastern europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755054/2020.LiveUAMap.eastern.europe.txt)
+
+[2020 LiveUAMap russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755065/2020.LiveUAMap.russia.txt)
+
+[2021 LiveUAMap eastern_europe.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755081/2021.LiveUAMap.eastern_europe.txt)
+
+[2021 LiveUAMap russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755082/2021.LiveUAMap.russia.txt)
+
 
