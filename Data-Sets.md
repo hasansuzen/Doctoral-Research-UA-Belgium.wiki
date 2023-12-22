@@ -1,6 +1,6 @@
 Welcome to the Doctoral-Research-UA-Belgium Wiki!
 
-You can access all data set processes in the data analysis of my PhD thesis and survey results data. 
+You can access all datasets processed in the data analysis sections of my PhD thesis. Further, you can see survey results data. 
 
 
 
