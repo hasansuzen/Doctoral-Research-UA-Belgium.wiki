@@ -8,9 +8,9 @@ You can access all datasets processed in the data analysis sections of my PhD th
 
 [Phoenix Armed Conflict 1946_2019.csv](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754684/Armed.Conflict.1946_2019.csv)
 
-[ukraine case (2012.11.21-2014.12.31).xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754701/ukraine.case.2012.11.21-2014.12.31.xlsx)
+[Combined_ukraine case (2012.11.21-2014.12.31).xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754701/ukraine.case.2012.11.21-2014.12.31.xlsx)
 
-[ukraine case (2019.03.11-2022.05.10).xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754703/ukraine.case.2019.03.11-2022.05.10.xlsx)
+[Combined_ukraine case (2019.03.11-2022.05.10).xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754703/ukraine.case.2019.03.11-2022.05.10.xlsx)
 
 [2.Ukraine(2019.03.11-2022.05.10).xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754747/2.Ukraine.2019.03.11-2022.05.10.xlsx)
 
