@@ -1,8 +1,9 @@
 Welcome to the Doctoral-Research-UA-Belgium Wiki!
 
-You can access all datasets processed in the data analysis sections of my PhD thesis. Further, you can see survey results data. 
+You can access all datasets processed in the data analysis sections of my PhD thesis. Further, you can see event distribution model values data. 
 
-[Multi-Layered Distribution Model Values Dataset.xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13778726/Multi-Layered.Distribution.Model.Values.Dataset.xlsx)
+[Multi Layered Distribution Model Values.xlsx](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/14601237/Multi.Layered.Distribution.Model.Values.xlsx)
+
 
 [Phoenix Armed Conflict 1946_2019.csv](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13754684/Armed.Conflict.1946_2019.csv)
 
