@@ -46,3 +46,7 @@ You can access all datasets processed in the data analysis sections of my PhD th
 [2021 LiveUAMap russia.txt](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/13755082/2021.LiveUAMap.russia.txt)
 
 
+[Correlates of War MIDA 5.0.csv](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/15406380/MIDA.5.0.csv)
+
+[Correlates of War MIDIP 5.0.csv](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/15406383/MIDIP.5.0.csv)
+
