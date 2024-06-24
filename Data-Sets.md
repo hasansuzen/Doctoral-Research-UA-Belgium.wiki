@@ -51,3 +51,8 @@ You can access all datasets processed in the data analysis sections of my PhD th
 [Correlates of War MIDIP 5.0.csv](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/15406383/MIDIP.5.0.csv)
 
 [UcdpPrioConflict_v23_1.csv](https://github.com/hasansuzen/Doctoral-Research-UA-Belgium/files/15497188/UcdpPrioConflict_v23_1.csv)
+
+[conflict types 46-99 .xlsx](https://github.com/user-attachments/files/15953912/conflict.types.46-99.xlsx)
+
+[conflict types 2000-recent .xlsx](https://github.com/user-attachments/files/15953921/conflict.types.2000-recent.xlsx)
+
