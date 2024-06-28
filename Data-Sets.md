@@ -56,3 +56,8 @@ You can access all datasets processed in the data analysis sections of my PhD th
 
 [conflict types 2000-recent .xlsx](https://github.com/user-attachments/files/15953921/conflict.types.2000-recent.xlsx)
 
+[phoenix list 46-99.xlsx](https://github.com/user-attachments/files/16033527/phoenix.list.46-99.xlsx)
+
+[phoenix list 2000-recent.xlsx](https://github.com/user-attachments/files/16033530/phoenix.list.2000-recent.xlsx)
+
+
